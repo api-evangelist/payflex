@@ -89,7 +89,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Payflex Agentic Access](https://apis.io/agentic-access/payflex/payflex-agentic-access/)
 
-#### JSON Schema (5)
+#### JSON Schema (13)
 
 The data models the API reads and writes.
 
@@ -97,13 +97,22 @@ The data models the API reads and writes.
 - [Create Order Request](https://apis.io/schemas/payflex/create-order-request/)
 - [Create Order Response](https://apis.io/schemas/payflex/create-order-response/)
 - [Order Status Response](https://apis.io/schemas/payflex/order-status-response/)
+- [ConfigurationResponse](https://apis.io/schemas/payflex/payflex-configuration-response/)
+- [CreateOrderRequest](https://apis.io/schemas/payflex/payflex-create-order-request/)
+- [CreateOrderResponse](https://apis.io/schemas/payflex/payflex-create-order-response/)
+- [OrderStatusResponse](https://apis.io/schemas/payflex/payflex-order-status-response/)
+- [RefundRequest](https://apis.io/schemas/payflex/payflex-refund-request/)
+- [RefundResponse](https://apis.io/schemas/payflex/payflex-refund-response/)
+- [TokenRequest](https://apis.io/schemas/payflex/payflex-token-request/)
+- [TokenResponse](https://apis.io/schemas/payflex/payflex-token-response/)
 - [Refund Request](https://apis.io/schemas/payflex/refund-request/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [context Context](https://apis.io/jsonld/payflex/context/)
+- [Payflex Context](https://apis.io/jsonld/payflex/payflex-context/)
 
 #### Examples (7)
 
@@ -126,11 +135,12 @@ Postman and Open Collection request collections.
 - [Payflex Merchant Authentication Orders API](https://apis.io/collections/payflex/open-payflex-orders-api/)
 - [Payflex Merchant Authentication Refunds API](https://apis.io/collections/payflex/open-payflex-refunds-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Payflex — jsonschema rules](https://apis.io/rules/payflex/payflex-jsonschema-spectral-rules/)
+- [Payflex API Rules](https://apis.io/rules/payflex/payflex-rules/)
 
 #### Security (2)
 
@@ -162,6 +172,8 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://payflex.co.za/)
+- [Documentation](https://docs.payflex.co.za/)
+- [API reference](https://docs.payflex.co.za/)
 - [Support](https://payflex.co.za/support/)
 - [Blog](https://payflex.co.za/merchant-hub/)
 - [Terms of service](https://payflex.co.za/terms-conditions/)
@@ -169,18 +181,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 33.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 38.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 61.2 |
+| Discoverability | 73.2 |
+| Contract quality | 69.3 |
 | Contract governance | 9.8 |
-| Operational transparency | 5.3 |
-| Developer ergonomics | 23.8 |
-| Access clarity | 26.3 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 31.9 |
 
-**Agent readiness 32.3** — agent-ready
+**Agent readiness 34.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -196,15 +208,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.3** — Payments
+**Regulatory alignment 17.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/payflex/](https://apis.io/providers/payflex/).
 
